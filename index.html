@@ -1,210 +1,757 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mostafa Abbasmollaei</title>
-<meta name="description" content="">
-<meta name="author" content="">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mostafa Abbasmollaei</title>
+  <meta name="description" content="Mostafa Abbasmollaei is a software engineer working on embedded systems, FPGAs and programmable networks. He is a Software Engineering Specialist at Grass Valley and holds a Ph.D. in Computer Engineering from Polytechnique Montréal.">
+  <meta name="author" content="Mostafa Abbasmollaei">
+  <link rel="canonical" href="https://abbasmollaei.github.io/homepage/">
 
-<!-- Favicons
-    ================================================== -->
-<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72.png">
-<link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114.png">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mostafa Abbasmollaei">
+  <meta property="og:description" content="Embedded systems, FPGAs and programmable networks. Software Engineering Specialist at Grass Valley; Ph.D., Polytechnique Montréal.">
+  <meta property="og:url" content="https://abbasmollaei.github.io/homepage/">
+  <meta property="og:image" content="https://abbasmollaei.github.io/homepage/img/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-<!-- Bootstrap -->
-<link rel="stylesheet" type="text/css"  href="css/bootstrap.css">
-<link rel="stylesheet" type="text/css" href="fonts/font-awesome/css/font-awesome.css">
+  <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a6e00'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23fff'%3EMA%3C/text%3E%3C/svg%3E">
 
-<!-- Stylesheet
-    ================================================== -->
-<link rel="stylesheet" type="text/css"  href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/nivo-lightbox/nivo-lightbox.css">
-<link rel="stylesheet" type="text/css" href="css/nivo-lightbox/default.css">
-<link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700,800,600,300' rel='stylesheet' type='text/css'>
-<script type="text/javascript" src="js/modernizr.custom.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 
-<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-<!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mostafa Abbasmollaei",
+    "url": "https://abbasmollaei.github.io/homepage/",
+    "image": "https://abbasmollaei.github.io/homepage/img/cover.jpg",
+    "jobTitle": "Software Engineering Specialist",
+    "worksFor": { "@type": "Organization", "name": "Grass Valley" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Polytechnique Montréal" },
+      { "@type": "CollegeOrUniversity", "name": "University of Tehran" },
+      { "@type": "CollegeOrUniversity", "name": "Shahid Beheshti University" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/mostafa-abbasmollaei/",
+      "https://github.com/abbasmollaei"
+    ]
+  }
+  </script>
 </head>
-<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-<!-- Navigation
-    ==========================================-->
-<nav id="menu" class="navbar navbar-default navbar-fixed-top">
-  <div class="container"> 
-    <!-- Brand and toggle get grouped for better mobile display -->
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
-      <a class="navbar-brand page-scroll" href="#page-top"><i class="fa fa-play fa-rotate-270"></i> Top</a> </div>
-    
-    <!-- Collect the nav links, forms, and other content for toggling -->
-    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-      <ul class="nav navbar-nav navbar-right">
-        <li><a href="#page-top" class="page-scroll">Home</a></li>
-        <li><a href="#about" class="page-scroll">About</a></li>
-        <li><a href="#education" class="page-scroll">Education</a></li>
-		<li><a href="#publication" class="page-scroll">Publications</a></li>
-        <li><a href="#contact" class="page-scroll">Contact</a></li>
-      </ul>
-    </div>
-    <!-- /.navbar-collapse --> 
-  </div>
-  <!-- /.container-fluid --> 
-</nav>
-<!-- Header -->
-<header id="header">
-  <div class="intro">
-    <div class="container">
-      <div class="row">
-        <div class="intro-text">
-          <h1>Mostafa Abbasmollaei</h1>
-          <p>Software Engineering Specialist at Grass Valley</p>
-          <a href="https://github.com/abbasmollaei/homepage/raw/master/data/mostafa-abbasmollaei-cv.pdf" class="btn btn-custom btn-lg page-scroll">Download CV</a> </div>
-      </div>
-    </div>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .3"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Mostafa Abbasmollaei, back to top">
+      <span class="brand-mark" aria-hidden="true">MA</span>
+      <span class="brand-name">Mostafa Abbasmollaei</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+      <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
   </div>
 </header>
-<!-- About Section -->
-<div id="about">
-  <div class="container">
-    <div class="section-title text-center center">
-      <h2>About Me</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <div class="col-xs-12 col-md-6"> <img src="img/about.jpg" class="img-responsive" alt=""> </div>
-      <div class="col-xs-12 col-md-6">
-        <div class="about-text">
-          <p>I hold a PhD in Computer Engineering from Polytechnique Montréal, specializing in FPGA-based packet processing, P4-programmable data planes, and high-level synthesis (HLS). My work integrates system-level software development with hardware acceleration to create flexible, high-performance, and scalable network architectures. <br><br>
-          At Grass Valley, I apply this expertise within the media broadcast industry, contributing to performance-critical systems that integrate advanced networking, embedded development, and real-time processing. <br><br>
-          My experience spans both research and industry, with a strong foundation in system-level C++, Linux development, embedded platforms, and FPGA-based solutions on AMD/Xilinx hardware. I work across diverse Linux environments and have practical expertise in scripting, inter-process communication, and embedded GUI development. I focus on building robust, maintainable systems that scale seamlessly from prototype to production. <br><br>
-		  My research interests are <strong>Programmable Networking</strong>, <strong>Digital Design</strong>, <strong>Embedded Systems</strong>, and <strong>Configurable Systems</strong>.<br><br>
-          <a href="https://github.com/abbasmollaei/homepage/raw/master/data/mostafa-abbasmollaei-cv.pdf" class="btn btn-default btn-lg page-scroll">Download CV</a></p> </div>
+
+<main id="main" class="wrap">
+
+  <!-- ================= INTRO ================= -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <figure class="cover">
+      <img src="img/cover.jpg" alt="Mostafa Abbasmollaei outdoors on a sunny day" width="1280" height="556" fetchpriority="high">
+    </figure>
+    <div class="hero-text">
+      <div class="hero-title">
+        <p class="eyebrow"><span class="pin" aria-hidden="true"></span>Montréal, Canada</p>
+        <h1>Mostafa Abbasmollaei</h1>
+        <p class="role">Software Engineering Specialist at Grass Valley</p>
       </div>
-    </div>
-  </div>
-</div>
-<!-- Education Section -->
-<div id="education">
-  <div class="container">
-    <div class="section-title text-center center">
-      <h2>Education</h2>
-      <hr>
-    </div>
-    <div class="intro-text">
-        <div class="education-text">
-            <ul>
-			<li>
-                <p><strong>Ph.D. in Computer Engineering, University of Montréal, Polytechnique Montréal, Montréal, Canada, (Present).</strong></p>
-		        <p>Thesis title: FPGA-based Architecture for P4-enabled Data Plane Packet Processing</p>
-		        <p>Under the supervision of Prof. Tarek Ould-Bachir and Co-supervision of Prof. Yvon Savaria</p>
-		        <p>GPA: 4/4</p><br>
-            </li>
-			<li>
-                <p><strong>M.Sc. in Computer Engineering, University of Tehran, Tehran, Iran, in 2018.</strong></p>
-		        <p>Thesis title: Decreasing the Effect of Process Variation on Detection of Hardware Trojan in Nanotechnology</p>
-		        <p>Under the supervision of Prof. Siamak Mohammadi</p>
-		        <p>GPA: 18.36/20</p><br>
-            </li>
-            <li>
-		        <p><strong>B.Sc. in Computer Engineering, Shahid Beheshti University, Tehran, Iran, in 2015.</strong></p>
-		        <p>Thesis title: Modeling of PID Controller with Finite Accuracy Computations</p>
-		        <p>Under the supervision of Prof. Hamidreza Mahdiani</p>
-		        <p>GPA: 17.12/20</p>
-            </li>
-            </ul>
-		</div>
-    </div>
-  </div>
-</div>
-<!-- Publications Section -->
-<div id="publication">
-  <div class="container">
-    <div class="section-title text-center center">
-      <h2>Publications</h2>
-      <hr>
-    </div>
-    <div class="intro-text">
-        <div class="publication-text">
-		<ul>
-            <li>
-		        F. Hajizadeh, M. Binesh Marvasti, S. A. Asghari, <strong>M. Abbasmollaei</strong>, A. M. Rahmani, <strong>Configurable DSI partitioned approximate multiplier</strong>, <strong>Future Generation Computer Systems</strong>, Volume 115, 2021, Pages 100-114, ISSN 0167-739X, <a href="https://doi.org/10.1016/j.future.2020.09.008">https://doi.org/10.1016/j.future.2020.09.008</a>.
-		    </li>
-			<li>
-		        <strong>M. Abbasmollaei</strong>, F. Hajizadeh, S. Mohammadi, M. Binesh Marvasti, S. A. Asghari, B. Samieiyan, <strong>A power constrained approximate multiplier with a high level of configurability</strong>, <strong>Microprocessors and Microsystems</strong>, Volume 90, 2022, ISSN 0141-9331, <a href="https://doi.org/10.1016/j.micpro.2022.104519">https://doi.org/10.1016/j.micpro.2022.104519</a>.
-		    </li>
-			<li>
-		        B. Samieiyan, P. MohammadiNasab, <strong>M. Abbasmollaei</strong>, F. Hajizadeh, M. Kangavari, <strong>Solving dimension reduction problems for classification using Promoted Crow Search Algorithm (PCSA)</strong>, <strong>Computing</strong>, 2022, <a href="https://doi.org/10.1007/s00607-021-01037-2">https://doi.org/10.1007/s00607-021-01037-2</a>.
-		    </li>
-			<li>
-		        B. Samieiyan, P. MohammadiNasab, <strong>M. Abbasmollaei</strong>, F. Hajizadeh, M. Kangavari, <strong>Novel optimized crow search algorithm for feature selection</strong>, <strong>Expert Systems with Applications</strong>, Volume 204, 2022, ISSN 0957-4174, <a href="https://doi.org/10.1016/j.eswa.2022.117486">https://doi.org/10.1016/j.eswa.2022.117486</a>.
-		    </li>
-		</ul>
-		</div>
-    </div>
-  </div>
-</div>
-<!-- Experiences Section -->
-<!-- Skills Section -->
-<!-- Contact Section -->
-<div id="contact" class="text-center">
-  <div class="container">
-    <div class="section-title center">
-      <h2>Contact</h2>
-      <hr>
-    </div>
-    <div class="col-md-8 col-md-offset-2">
-      <form name="sentMessage" id="contactForm" novalidate>
-        <div class="row">
-          <div class="col-md-6">
-            <div class="form-group">
-              <input type="text" id="name" class="form-control" placeholder="Name" required="required">
-              <p class="help-block text-danger"></p>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="form-group">
-              <input type="email" id="email" class="form-control" placeholder="Email" required="required">
-              <p class="help-block text-danger"></p>
-            </div>
-          </div>
-        </div>
-        <div class="form-group">
-          <textarea name="message" id="message" class="form-control" rows="4" placeholder="Message" required></textarea>
-          <p class="help-block text-danger"></p>
-        </div>
-        <div id="success"></div>
-        <button type="submit" class="btn btn-default btn-lg">Send Message</button>
-      </form>
-      <div class="social">
-        <ul>
-          <li><a href="https://www.linkedin.com/in/mostafa-abbasmollaei"><i class="fa fa-linkedin"></i></a></li>
-          <li><a href="mostafa.abbasmollaei@polymtl.ca"><i class="fa fa-mail"></i></a></li>
+      <div class="hero-about">
+        <p class="bio">
+          I work where software meets hardware: embedded Linux on adaptive SoCs, FPGA data planes,
+          and the high-speed networks that connect them. At Grass Valley, I develop the embedded
+          software and firmware behind SDI-to-IP platforms for broadcast media. I hold a Ph.D. in
+          Computer Engineering from Polytechnique Montréal, where my research automated the path
+          from P4 programs to efficient FPGA packet-processing hardware.
+        </p>
+        <ul class="links">
+          <li><a class="pill pill-solid" href="mailto:mostafa.abbasy@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+          <li><a class="pill" href="https://www.linkedin.com/in/mostafa-abbasmollaei/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+          <li><a class="pill" href="https://github.com/abbasmollaei" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
         </ul>
       </div>
     </div>
-  </div>
-</div>
-<div id="footer">
-  <div class="container text-center">
-    <div class="fnav">
-      <p>Copyright &copy; 2016 Spectrum. Designed by <a href="http://www.templatewire.com" rel="nofollow">TemplateWire</a></p>
+  </section>
+
+  <!-- ================= INTERESTS ================= -->
+  <section class="section" id="interests">
+    <header class="section-head">
+      <span class="num">01</span>
+      <h2>Interests</h2>
+    </header>
+    <div class="section-body">
+      <ul class="interests">
+        <li class="reveal">
+          <h3>Programmable networking</h3>
+          <p>P4 data planes, packet processing at line rate, and in-network telemetry.</p>
+        </li>
+        <li class="reveal">
+          <h3>Digital design &amp; co-design</h3>
+          <p>FPGAs and adaptive SoCs, and the software that brings them to life.</p>
+        </li>
+        <li class="reveal">
+          <h3>Embedded &amp; real-time systems</h3>
+          <p>Embedded Linux and timing-critical software on constrained platforms.</p>
+        </li>
+        <li class="reveal">
+          <h3>Configurable systems</h3>
+          <p>Reconfigurable hardware and configurable, approximate computing.</p>
+        </li>
+        <li class="reveal">
+          <h3>Edge AI &amp; ML acceleration</h3>
+          <p>Efficient neural-network inference on small devices and dedicated accelerators.</p>
+        </li>
+        <li class="reveal">
+          <h3>AI-assisted engineering</h3>
+          <p>AI agents and local LLMs as practical tools for engineering software.</p>
+        </li>
+      </ul>
     </div>
+  </section>
+
+  <!-- ================= PROJECTS (index) ================= -->
+  <section class="section" id="projects">
+    <header class="section-head">
+      <span class="num">02</span>
+      <h2>Projects</h2>
+      <p class="section-note">What I'm building now, and selected past work.</p>
+    </header>
+    <div class="section-body">
+      <div class="project-index">
+        <div class="reveal">
+          <h3 class="subhead"><span class="live-dot" aria-hidden="true"></span>Ongoing</h3>
+          <ol>
+            <li><a href="#p-media-over-ip"><span class="idx">02.1</span>ACE3901-IO &amp; XIP3901-IO</a></li>
+            <li><a href="#p-ai-simulator"><span class="idx">02.2</span>AI-enabled simulator interface</a></li>
+            <li><a href="#p-edge-ai"><span class="idx">02.3</span>Edge AI on NVIDIA Jetson Orin Nano</a></li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <h3 class="subhead">Past</h3>
+          <ol>
+            <li><a href="#p-p4thls"><span class="idx">02.4</span>P4THLS</a></li>
+            <li><a href="#p-stateful-p4thls"><span class="idx">02.5</span>Stateful P4THLS</a></li>
+            <li><a href="#p-hlscam"><span class="idx">02.6</span>HLSCAM</a></li>
+            <li><a href="#p-agf"><span class="idx">02.7</span>Resilient FPGA-based access gateway function</a></li>
+            <li><a href="#p-cache-sim"><span class="idx">02.8</span>Cache simulator</a></li>
+            <li><a href="#p-approx-mult"><span class="idx">02.9</span>Configurable approximate multipliers</a></li>
+            <li><a href="#p-av-mixer"><span class="idx">02.10</span>2 M/E audio/video mixer switch</a></li>
+            <li><a href="#p-soft-panel"><span class="idx">02.11</span>Soft Panel for the video mixer switch</a></li>
+            <li><a href="#p-hw-trojan"><span class="idx">02.12</span>Hardware Trojan detection under process variation</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02.1 ---------- -->
+  <section class="section project" id="p-media-over-ip" data-nav="projects" aria-labelledby="t-media-over-ip">
+    <header class="section-head project-head">
+      <span class="num">02.1</span>
+      <span class="badge"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
+      <p class="project-meta"><span>Grass Valley</span><span class="when">Since Jun 2025</span></p>
+      <figure class="project-shot">
+        <img src="img/ace-3901.jpg" alt="Grass Valley ACE-3901 processing card" width="480" height="300" loading="lazy" decoding="async">
+        <figcaption>ACE-3901 · Grass Valley</figcaption>
+      </figure>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-media-over-ip">ACE3901-IO &amp; XIP3901-IO</h3>
+      <p class="project-sub">SDI-to-IP platforms for broadcast media</p>
+      <div class="prose">
+        <p>
+          Two media-over-IP platforms that carry video, audio and ancillary data from SDI onto IP
+          networks using SMPTE ST&nbsp;2110: ACE3901-IO, a high-density SDI-to-IP processing
+          platform, and XIP3901-IO, an SDI-to-IP media gateway.
+        </p>
+        <p>
+          The work covers their embedded software and firmware on AMD Versal adaptive SoCs and
+          Virtex FPGAs: the boot flow and low-level programming, Linux control and driver
+          interfaces for 100&nbsp;Gbps Ethernet and QSFP modules, network traffic monitoring and
+          IGMP/multicast, PTP time synchronization, and the Yocto- and Buildroot-based Linux images.
+          The hardware/software interface is brought up and debugged in close collaboration with
+          the FPGA and hardware teams.
+        </p>
+      </div>
+      <ul class="facts" aria-label="Key figures">
+        <li><strong>400&nbsp;Gbps</strong> network bandwidth</li>
+        <li><strong>8</strong> UHD SDI channels</li>
+        <li><strong>ST&nbsp;2110</strong> video, audio &amp; data</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ---------- 02.2 ---------- -->
+  <section class="section project" id="p-ai-simulator" data-nav="projects" aria-labelledby="t-ai-simulator">
+    <header class="section-head project-head">
+      <span class="num">02.2</span>
+      <span class="badge"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
+      <p class="project-meta"><span>Simulation &amp; AI tooling</span><span class="when">Since Sep 2026</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-ai-simulator">AI-enabled simulator interface</h3>
+      <p class="project-sub">A simulation environment that people and AI agents can both drive</p>
+      <div class="prose">
+        <p>
+          A desktop environment for building, running and analyzing simulations, with
+          high-performance plotting of results and an orthogonal wire-routing and auto-layout engine
+          that keeps schematics free of overlapping wires and component crossings. Simulations can
+          also be executed remotely on a real-time Linux service or an FPGA board.
+        </p>
+        <p>
+          A Model Context Protocol (MCP) server lets common AI agents and assistants build models,
+          manage simulations and read results. A built-in assistant downloads and runs open-source
+          LLMs locally with llama.cpp (CPU, Vulkan or CUDA), using retrieval from a built-in
+          knowledge base and tool calling.
+        </p>
+      </div>
+      <ul class="facts" aria-label="Highlights">
+        <li><strong>MCP</strong> server for AI agents</li>
+        <li><strong>Local LLM</strong> assistant</li>
+        <li><strong>Auto-layout</strong> &amp; wire routing</li>
+        <li><strong>Remote runs</strong> on real-time Linux &amp; FPGA</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ---------- 02.3 ---------- -->
+  <section class="section project" id="p-edge-ai" data-nav="projects" aria-labelledby="t-edge-ai">
+    <header class="section-head project-head">
+      <span class="num">02.3</span>
+      <span class="badge"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
+      <p class="project-meta"><span>Personal project</span><span class="when">Since Dec 2025</span></p>
+      <figure class="project-shot">
+        <img src="img/jetson-orin-nano.jpg" alt="NVIDIA Jetson Orin Nano developer kit" width="480" height="300" loading="lazy" decoding="async">
+        <figcaption>Jetson Orin Nano · NVIDIA</figcaption>
+      </figure>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-edge-ai">Edge AI on NVIDIA Jetson Orin Nano</h3>
+      <p class="project-sub">Fast neural-network inference on small devices</p>
+      <div class="prose">
+        <p>
+          Neural-network inference is deployed and optimized on the GPU-accelerated Jetson Orin
+          Nano and on Raspberry Pi. Models are taken from Python deep-learning frameworks to
+          compiled, hardware-optimized inference engines, and latency and throughput are compared
+          across CPU and GPU edge targets.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02.4 ---------- -->
+  <section class="section project" id="p-p4thls" data-nav="projects" aria-labelledby="t-p4thls">
+    <header class="section-head project-head">
+      <span class="num">02.4</span>
+      <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2024 – 2025</span></p>
+      <figure class="project-shot">
+        <img src="img/alveo-u280.jpg" alt="AMD Alveo U280 accelerator card" width="480" height="300" loading="lazy" decoding="async">
+        <figcaption>Alveo U280 · AMD</figcaption>
+      </figure>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-p4thls">P4THLS</h3>
+      <p class="project-sub">Automated P4-to-HLS code generation for FPGA packet processing</p>
+      <div class="prose">
+        <p>
+          P4 lets engineers describe how a network device should process packets; P4THLS turns
+          those descriptions into efficient FPGA hardware. A Python tool extracts the headers,
+          parsers, tables and actions of a P4 program and generates pipelined HLS C++ from reusable
+          templates, covering the whole data plane: parsing, match-action processing, metadata
+          handling and deparsing.
+        </p>
+        <p>
+          The flow from code generation through C/RTL co-simulation to bitstream is fully
+          automated. Host software drives an AMD Alveo U280 card over PCIe, where designs were
+          benchmarked for throughput, latency and resource use with DPDK and TRex traffic.
+        </p>
+      </div>
+      <a class="more" href="https://doi.org/10.1109/ACCESS.2025.3610893" target="_blank" rel="noopener">IEEE Access, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ---------- 02.5 ---------- -->
+  <section class="section project" id="p-stateful-p4thls" data-nav="projects" aria-labelledby="t-stateful-p4thls">
+    <header class="section-head project-head">
+      <span class="num">02.5</span>
+      <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2025</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-stateful-p4thls">Stateful P4THLS</h3>
+      <p class="project-sub">Telemetry and flow control on FPGA data planes</p>
+      <div class="prose">
+        <p>
+          Extends P4THLS to stateful packet processing, generating HLS C++ for P4 registers and
+          state-dependent operations so FPGA data planes can support in-network telemetry and
+          flow control.
+        </p>
+      </div>
+      <a class="more" href="https://doi.org/10.3390/fi17110530" target="_blank" rel="noopener">Future Internet, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ---------- 02.6 ---------- -->
+  <section class="section project" id="p-hlscam" data-nav="projects" aria-labelledby="t-hlscam">
+    <header class="section-head project-head">
+      <span class="num">02.6</span>
+      <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2025</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-hlscam">HLSCAM</h3>
+      <p class="project-sub">Content-addressable memories in HLS</p>
+      <div class="prose">
+        <p>
+          Parameterized, fine-tuned HLS C++ architectures for content-addressable memories, the
+          fast lookup structures behind match-action tables. Architectural alternatives are
+          explored along with their performance and resource trade-offs on FPGAs.
+        </p>
+      </div>
+      <a class="more" href="https://doi.org/10.3390/electronics14091765" target="_blank" rel="noopener">Electronics, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ---------- 02.7 ---------- -->
+  <section class="section project" id="p-agf" data-nav="projects" aria-labelledby="t-agf">
+    <header class="section-head project-head">
+      <span class="num">02.7</span>
+      <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2024</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-agf">Resilient FPGA-based access gateway function</h3>
+      <p class="project-sub">From P4 to RTL, with a resilient operating mode</p>
+      <div class="prose">
+        <p>
+          An FPGA-based Access Gateway Function built from P4-generated RTL that operates in both
+          a normal and a resilient mode.
+        </p>
+      </div>
+      <a class="more" href="https://doi.org/10.1109/DRCN60692.2024.10539150" target="_blank" rel="noopener">DRCN, 2024<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ---------- 02.8 ---------- -->
+  <section class="section project" id="p-cache-sim" data-nav="projects" aria-labelledby="t-cache-sim">
+    <header class="section-head project-head">
+      <span class="num">02.8</span>
+      <p class="project-meta"><span>Polytechnique Montréal</span><span class="when">2023</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-cache-sim">Cache simulator</h3>
+      <p class="project-sub">A desktop tool that also runs as a service</p>
+      <div class="prose">
+        <p>
+          A modular C++ cache simulator with a Qt graphical interface, first built as a standalone
+          desktop application and later extended with a REST API so it can run as a server-side
+          component.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02.9 ---------- -->
+  <section class="section project" id="p-approx-mult" data-nav="projects" aria-labelledby="t-approx-mult">
+    <header class="section-head project-head">
+      <span class="num">02.9</span>
+      <p class="project-meta"><span>Research · computer arithmetic</span><span class="when">2021 – 2022</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-approx-mult">Configurable approximate multipliers</h3>
+      <p class="project-sub">Trading a little accuracy for a lot less power</p>
+      <div class="prose">
+        <p>
+          Approximate multiplier designs that trade a controlled amount of accuracy for lower
+          power, with a high level of configurability so the accuracy can be tuned to a power
+          budget.
+        </p>
+      </div>
+      <span class="more-group">
+        <a class="more" href="https://doi.org/10.1016/j.micpro.2022.104519" target="_blank" rel="noopener">Microprocessors and Microsystems, 2022<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="more" href="https://doi.org/10.1016/j.future.2020.09.008" target="_blank" rel="noopener">FGCS, 2021<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </span>
+    </div>
+  </section>
+
+  <!-- ---------- 02.10 ---------- -->
+  <section class="section project" id="p-av-mixer" data-nav="projects" aria-labelledby="t-av-mixer">
+    <header class="section-head project-head">
+      <span class="num">02.10</span>
+      <p class="project-meta"><span>SAMIM Company · Tehran</span><span class="when">2019 – 2021</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-av-mixer">2 M/E audio/video mixer switch</h3>
+      <p class="project-sub">A real-time embedded video mixer</p>
+      <div class="prose">
+        <p>
+          The mixer's embedded software architecture was designed around multithreaded processes,
+          inter-process communication and a custom Yocto-based Linux deployment on NXP i.MX6
+          boards. Audio/video capture, processing and streaming pipelines were built with
+          GStreamer and FFmpeg, and the physical panel's GUI was developed to integrate touch
+          displays, crossbar keys, joysticks and rotary controls.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02.11 ---------- -->
+  <section class="section project" id="p-soft-panel" data-nav="projects" aria-labelledby="t-soft-panel">
+    <header class="section-head project-head">
+      <span class="num">02.11</span>
+      <p class="project-meta"><span>SAMIM Company · Tehran</span><span class="when">2018 – 2019</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-soft-panel">Soft Panel for the video mixer switch</h3>
+      <p class="project-sub">A software alternative to a physical control panel</p>
+      <div class="prose">
+        <p>
+          A Qt/C++ desktop application that replaces the video mixer's physical control panel with
+          a cost-effective software alternative, communicating with the mixer's processing server
+          over ZeroMQ.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02.12 ---------- -->
+  <section class="section project" id="p-hw-trojan" data-nav="projects" aria-labelledby="t-hw-trojan">
+    <header class="section-head project-head">
+      <span class="num">02.12</span>
+      <p class="project-meta"><span>M.Sc. thesis · University of Tehran</span><span class="when">2018</span></p>
+    </header>
+    <div class="section-body reveal">
+      <h3 class="project-title" id="t-hw-trojan">Hardware Trojan detection under process variation</h3>
+      <p class="project-sub">Hardware security in nanoscale chips</p>
+      <div class="prose">
+        <p>
+          Research, based on circuit-level simulation, on reducing the effect of manufacturing
+          process variation in nanoscale chips, which can mask the traces of a hardware Trojan, so
+          that malicious circuit modifications are detected more reliably.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section" id="experience">
+    <header class="section-head">
+      <span class="num">03</span>
+      <h2>Experience</h2>
+    </header>
+    <div class="section-body">
+      <ol class="entries">
+        <li class="entry reveal">
+          <div class="entry-when">Jun 2025 – Present</div>
+          <div class="entry-body">
+            <h3>Software Engineering Specialist (C++)</h3>
+            <p class="entry-meta">Grass Valley · Montréal, Canada</p>
+            <p class="desc">
+              Embedded software and firmware for broadcast media-over-IP platforms (ACE3901-IO and
+              XIP3901-IO) built on AMD Versal adaptive SoCs and Virtex FPGAs.
+            </p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">Jan 2022 – Dec 2025</div>
+          <div class="entry-body">
+            <h3>Ph.D. Researcher, FPGA-based packet processing</h3>
+            <p class="entry-meta">Polytechnique Montréal · Montréal, Canada</p>
+            <p class="desc">
+              Automated generation of FPGA data planes from P4 programs (P4THLS) and its extensions
+              for stateful processing, CAM-based lookups and resilient gateways, published in IEEE
+              Access, Future Internet, Electronics and DRCN.
+            </p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2023, 2025</div>
+          <div class="entry-body">
+            <h3>Teaching Assistant</h3>
+            <p class="entry-meta">Polytechnique Montréal · Montréal, Canada</p>
+            <p class="desc">
+              Embedded Configurable Processors (INF8505), Programmable Logic Systems (ELE3311) and
+              Digital Logic Systems (INF1500).
+            </p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">Sep 2018 – Nov 2021</div>
+          <div class="entry-body">
+            <h3>Embedded System Developer</h3>
+            <p class="entry-meta">SAMIM Company · Tehran, Iran</p>
+            <p class="desc">
+              Embedded Linux applications, communication protocols and user interfaces for real-time
+              audio/video systems, including the 2 M/E mixer switch and its Soft Panel, on Yocto-based
+              Linux for NXP i.MX6 platforms.
+            </p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2013 – 2015</div>
+          <div class="entry-body">
+            <h3>Teaching Assistant</h3>
+            <p class="entry-meta">Shahid Beheshti University · Tehran, Iran</p>
+            <p class="desc">
+              Advanced Computer Programming, Algorithm Design, Theory of Machines and Languages, and
+              Digital Systems and Circuits.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section class="section" id="education">
+    <header class="section-head">
+      <span class="num">04</span>
+      <h2>Education</h2>
+    </header>
+    <div class="section-body">
+      <ol class="entries">
+        <li class="entry reveal">
+          <div class="entry-when">2022 – 2025</div>
+          <div class="entry-body">
+            <h3>Ph.D. in Computer Engineering</h3>
+            <p class="entry-meta">Polytechnique Montréal · Montréal, Canada</p>
+            <p class="thesis"><span class="thesis-label">Thesis</span>FPGA-Friendly Programmable Data Plane: A Transition From P4 Semantics to Pipeline Implementations via High-Level Synthesis Approaches</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2015 – 2018</div>
+          <div class="entry-body">
+            <h3>M.Sc. in Computer Engineering</h3>
+            <p class="entry-meta">University of Tehran · Tehran, Iran</p>
+            <p class="thesis"><span class="thesis-label">Thesis</span>Decreasing the Effect of Process Variation on Detection of Hardware Trojan in Nanotechnology</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2011 – 2015</div>
+          <div class="entry-body">
+            <h3>B.Sc. in Computer Engineering</h3>
+            <p class="entry-meta">Shahid Beheshti University · Tehran, Iran</p>
+            <p class="thesis"><span class="thesis-label">Thesis</span>Modeling of PID Controller with Finite Accuracy Computations</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= PUBLICATIONS ================= -->
+  <section class="section" id="publications">
+    <header class="section-head">
+      <span class="num">05</span>
+      <h2>Publications</h2>
+    </header>
+    <div class="section-body">
+      <ol class="entries pubs">
+        <li class="entry reveal">
+          <div class="entry-when">Under review</div>
+          <div class="entry-body">
+            <span class="pub-title pub-title-plain">Deep Learning Accelerators: Life Cycle, Ecosystem, and Future Roadmap</span>
+            <p class="venue">ACM Computing Surveys</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2025</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1109/ACCESS.2025.3610893" target="_blank" rel="noopener">P4THLS: A Templated HLS Framework to Automate Efficient Mapping of P4 Data-Plane Applications to FPGAs</a>
+            <p class="authors"><b>M. Abbasmollaei</b>, T. Ould-Bachir, Y. Savaria</p>
+            <p class="venue">IEEE Access, vol. 13, pp. 164829–164845</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2025</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.3390/fi17110530" target="_blank" rel="noopener">A Stateful Extension to P4THLS for Advanced Telemetry and Flow Control</a>
+            <p class="authors"><b>M. Abbasmollaei</b>, T. Ould-Bachir, Y. Savaria</p>
+            <p class="venue">Future Internet, 17, 530</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2025</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.3390/electronics14091765" target="_blank" rel="noopener">HLSCAM: Fine-Tuned HLS-based Content Addressable Memory Implementation for Packet Processing on FPGA</a>
+            <p class="authors"><b>M. Abbasmollaei</b>, T. Ould-Bachir, Y. Savaria</p>
+            <p class="venue">Electronics, 14, 1765</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2024</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1109/DRCN60692.2024.10539150" target="_blank" rel="noopener">Normal and Resilient Mode FPGA-based Access Gateway Function Through P4-generated RTL</a>
+            <p class="authors"><b>M. Abbasmollaei</b>, T. Ould-Bachir, Y. Savaria</p>
+            <p class="venue">20th International Conference on the Design of Reliable Communication Networks (DRCN), Montréal, pp. 32–38</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2024</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1145/3673225" target="_blank" rel="noopener">Secure UAV (Drone) and the Great Promise of AI</a>
+            <p class="authors">B. Zolfaghari, <b>M. Abbasmollaei</b>, F. Hajizadeh, N. Yanai, Kh. Bibak</p>
+            <p class="venue">ACM Computing Surveys</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2022</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1016/j.micpro.2022.104519" target="_blank" rel="noopener">A Power Constrained Approximate Multiplier with a High Level of Configurability</a>
+            <p class="authors"><b>M. Abbasmollaei</b>, F. Hajizadeh, S. Mohammadi, M. Binesh Marvasti, S. A. Asghari, B. Samieiyan</p>
+            <p class="venue">Microprocessors and Microsystems, vol. 90, 104519</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2022</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1016/j.eswa.2022.117486" target="_blank" rel="noopener">Novel Optimized Crow Search Algorithm for Feature Selection</a>
+            <p class="authors">B. Samieiyan, P. MohammadiNasab, <b>M. Abbasmollaei</b>, F. Hajizadeh, M. Kangavari</p>
+            <p class="venue">Expert Systems with Applications, vol. 204</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2022</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1007/s00607-021-01037-2" target="_blank" rel="noopener">Solving Dimension Reduction Problems for Classification Using Promoted Crow Search Algorithm (PCSA)</a>
+            <p class="authors">B. Samieiyan, P. MohammadiNasab, <b>M. Abbasmollaei</b>, F. Hajizadeh, M. Kangavari</p>
+            <p class="venue">Computing</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-when">2021</div>
+          <div class="entry-body">
+            <a class="pub-title" href="https://doi.org/10.1016/j.future.2020.09.008" target="_blank" rel="noopener">Configurable DSI Partitioned Approximate Multiplier</a>
+            <p class="authors">F. Hajizadeh, M. Binesh Marvasti, S. A. Asghari, <b>M. Abbasmollaei</b>, A. M. Rahmani</p>
+            <p class="venue">Future Generation Computer Systems, vol. 115, pp. 100–114</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section" id="contact">
+    <header class="section-head">
+      <span class="num">06</span>
+      <h2>Contact</h2>
+    </header>
+    <div class="section-body">
+      <p class="contact-lede">
+        Always happy to talk about embedded systems, FPGAs, programmable networks and edge AI, or
+        about working together.
+      </p>
+      <a class="contact-mail" href="mailto:mostafa.abbasy@gmail.com">mostafa.abbasy@gmail.com</a>
+      <ul class="links">
+        <li><a class="pill" href="https://www.linkedin.com/in/mostafa-abbasmollaei/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li><a class="pill" href="https://github.com/abbasmollaei" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Mostafa Abbasmollaei</span>
+    <a href="#top">Back to top ↑</a>
   </div>
-</div>
-<script type="text/javascript" src="js/jquery.1.11.1.js"></script> 
-<script type="text/javascript" src="js/bootstrap.js"></script> 
-<script type="text/javascript" src="js/SmoothScroll.js"></script> 
-<script type="text/javascript" src="js/nivo-lightbox.js"></script> 
-<script type="text/javascript" src="js/jquery.isotope.js"></script> 
-<script type="text/javascript" src="js/jqBootstrapValidation.js"></script> 
-<script type="text/javascript" src="js/contact_me.js"></script> 
-<script type="text/javascript" src="js/main.js"></script>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+
+    // Theme toggle: flips between light and dark and remembers the choice.
+    var toggle = document.getElementById('theme-toggle');
+    var mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    function current() {
+      var t = root.getAttribute('data-theme');
+      if (t) return t;
+      return mql && mql.matches ? 'dark' : 'light';
+    }
+    toggle.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+
+    // Hairline under the top bar once the page scrolls.
+    var bar = document.getElementById('topbar');
+    function onScroll() { bar.classList.toggle('scrolled', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+
+    // Fade items in as they enter the viewport.
+    var revealer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); revealer.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function (el) { revealer.observe(el); });
+
+    // Highlight the nav link of the section in view (project sections map to "Projects").
+    var links = {};
+    document.querySelectorAll('.nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var a = links[e.target.getAttribute('data-nav') || e.target.id];
+        Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
+        if (a) a.setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+  })();
+</script>
 </body>
 </html>
