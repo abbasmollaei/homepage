@@ -168,7 +168,7 @@
         <div class="reveal">
           <h3 class="subhead"><span class="live-dot" aria-hidden="true"></span>Ongoing</h3>
           <ol>
-            <li><a href="#p-media-over-ip"><span class="idx">02.1</span>ACE3901-IO &amp; XIP3901-IO</a></li>
+            <li><a href="#p-media-over-ip"><span class="idx">02.1</span>High-density SDI/IP hardware platforms</a></li>
             <li><a href="#p-ai-simulator"><span class="idx">02.2</span>AI-enabled simulator interface</a></li>
             <li><a href="#p-edge-ai"><span class="idx">02.3</span>Edge AI on NVIDIA Jetson Orin Nano</a></li>
           </ol>
@@ -198,32 +198,30 @@
       <span class="badge"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
       <p class="project-meta"><span>Grass Valley</span><span class="when">Since Jun 2025</span></p>
       <figure class="project-shot">
-        <img src="img/ace-3901.jpg" alt="Grass Valley ACE-3901 processing card" width="480" height="300" loading="lazy" decoding="async">
-        <figcaption>ACE-3901 · Grass Valley</figcaption>
+        <img src="img/ace-3901.jpg" alt="Grass Valley SDI/IP processing card" width="480" height="300" loading="lazy" decoding="async">
+        <figcaption>Image · Grass Valley</figcaption>
       </figure>
     </header>
     <div class="section-body reveal">
-      <h3 class="project-title" id="t-media-over-ip">ACE3901-IO &amp; XIP3901-IO</h3>
-      <p class="project-sub">SDI-to-IP platforms for broadcast media</p>
+      <h3 class="project-title" id="t-media-over-ip">High-density SDI/IP hardware platforms</h3>
+      <p class="project-sub">Moving broadcast video between SDI and IP networks</p>
       <div class="prose">
         <p>
-          Two media-over-IP platforms that carry video, audio and ancillary data from SDI onto IP
-          networks using SMPTE ST&nbsp;2110: ACE3901-IO, a high-density SDI-to-IP processing
-          platform, and XIP3901-IO, an SDI-to-IP media gateway.
+          The design of high-density hardware platforms that carry SDI video, audio and ancillary
+          data over IP networks, and IP streams back to SDI, with 400&nbsp;Gbps of network capacity
+          through QSFP interfaces.
         </p>
         <p>
-          The work covers their embedded software and firmware on AMD Versal adaptive SoCs and
-          Virtex FPGAs: the boot flow and low-level programming, Linux control and driver
-          interfaces for 100&nbsp;Gbps Ethernet and QSFP modules, network traffic monitoring and
-          IGMP/multicast, PTP time synchronization, and the Yocto- and Buildroot-based Linux images.
-          The hardware/software interface is brought up and debugged in close collaboration with
-          the FPGA and hardware teams.
+          The work covers the embedded software and firmware on adaptive SoCs and FPGAs: the boot
+          flow and low-level programming, Linux control and driver interfaces for high-speed
+          Ethernet and QSFP modules, network traffic monitoring and multicast, PTP time
+          synchronization, and the embedded Linux images. The hardware/software interface is
+          brought up and debugged in close collaboration with the FPGA and hardware teams.
         </p>
       </div>
       <ul class="facts" aria-label="Key figures">
-        <li><strong>400&nbsp;Gbps</strong> network bandwidth</li>
-        <li><strong>8</strong> UHD SDI channels</li>
-        <li><strong>ST&nbsp;2110</strong> video, audio &amp; data</li>
+        <li><strong>400&nbsp;Gbps</strong> QSFP network capacity</li>
+        <li><strong>SDI ⇄ IP</strong> in both directions</li>
       </ul>
     </div>
   </section>
@@ -491,8 +489,8 @@
             <h3>Software Engineering Specialist (C++)</h3>
             <p class="entry-meta">Grass Valley · Montréal, Canada</p>
             <p class="desc">
-              Embedded software and firmware for broadcast media-over-IP platforms (ACE3901-IO and
-              XIP3901-IO) built on AMD Versal adaptive SoCs and Virtex FPGAs.
+              Embedded software and firmware for high-density SDI/IP hardware platforms for
+              broadcast media.
             </p>
           </div>
         </li>
