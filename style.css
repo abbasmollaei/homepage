@@ -517,23 +517,45 @@ b, strong { font-weight: 600; }
 }
 .facts strong { color: var(--text); }
 
-.more-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 22px;
+/* Related publications under a project */
+.related {
+  max-width: 70ch;
+  margin-top: 28px;
 }
-.more {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  margin-top: 18px;
-  color: var(--accent);
-  font-size: 0.9rem;
+.related-title {
+  margin-bottom: 6px;
+  color: var(--faint);
+  font: 500 11.5px/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.related li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.related li:last-child { border-bottom: 0; }
+.related a {
+  font-size: 0.95rem;
   font-weight: 500;
+  line-height: 1.45;
+  transition: color .15s ease;
 }
-.more .icon { font-size: 0.85em; transition: transform .15s ease; }
-.more:hover { text-decoration: underline; text-underline-offset: 3px; }
-.more:hover .icon { transform: translate(2px, -2px); }
+.related a .icon {
+  margin-left: 6px;
+  color: var(--accent);
+  font-size: 0.8em;
+  vertical-align: -1px;
+  transition: transform .15s ease;
+}
+.related a:hover { color: var(--accent); }
+.related a:hover .icon { transform: translate(2px, -2px); }
+.related-venue {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-style: italic;
+}
 
 /* ---------- Entries (experience, education, publications) ---------- */
 .entry {

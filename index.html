@@ -177,14 +177,12 @@
           <h3 class="subhead">Past</h3>
           <ol>
             <li><a href="#p-p4thls"><span class="idx">02.4</span>P4THLS</a></li>
-            <li><a href="#p-stateful-p4thls"><span class="idx">02.5</span>Stateful P4THLS</a></li>
-            <li><a href="#p-hlscam"><span class="idx">02.6</span>HLSCAM</a></li>
-            <li><a href="#p-agf"><span class="idx">02.7</span>Resilient FPGA-based access gateway function</a></li>
-            <li><a href="#p-cache-sim"><span class="idx">02.8</span>Cache simulator</a></li>
-            <li><a href="#p-approx-mult"><span class="idx">02.9</span>Configurable approximate multipliers</a></li>
-            <li><a href="#p-av-mixer"><span class="idx">02.10</span>2 M/E audio/video mixer switch</a></li>
-            <li><a href="#p-soft-panel"><span class="idx">02.11</span>Soft Panel for the video mixer switch</a></li>
-            <li><a href="#p-hw-trojan"><span class="idx">02.12</span>Hardware Trojan detection under process variation</a></li>
+            <li><a href="#p-hlscam"><span class="idx">02.5</span>HLSCAM</a></li>
+            <li><a href="#p-agf"><span class="idx">02.6</span>Resilient FPGA-based access gateway function</a></li>
+            <li><a href="#p-cache-sim"><span class="idx">02.7</span>Cache simulator</a></li>
+            <li><a href="#p-av-mixer"><span class="idx">02.8</span>2 M/E audio/video mixer switch</a></li>
+            <li><a href="#p-soft-panel"><span class="idx">02.9</span>Soft Panel for the video mixer switch</a></li>
+            <li><a href="#p-hw-trojan"><span class="idx">02.10</span>Hardware Trojan detection under process variation</a></li>
           </ol>
         </div>
       </div>
@@ -239,9 +237,8 @@
       <div class="prose">
         <p>
           A desktop environment for building, running and analyzing simulations, with
-          high-performance plotting of results and an orthogonal wire-routing and auto-layout engine
-          that keeps schematics free of overlapping wires and component crossings. Simulations can
-          also be executed remotely on a real-time Linux service or an FPGA board.
+          high-performance plotting of results. Simulations can also be executed remotely on a
+          real-time Linux service or an FPGA board.
         </p>
         <p>
           A Model Context Protocol (MCP) server lets common AI agents and assistants build models,
@@ -253,7 +250,6 @@
       <ul class="facts" aria-label="Highlights">
         <li><strong>MCP</strong> server for AI agents</li>
         <li><strong>Local LLM</strong> assistant</li>
-        <li><strong>Auto-layout</strong> &amp; wire routing</li>
         <li><strong>Remote runs</strong> on real-time Linux &amp; FPGA</li>
       </ul>
     </div>
@@ -299,46 +295,29 @@
       <p class="project-sub">Automated P4-to-HLS code generation for FPGA packet processing</p>
       <div class="prose">
         <p>
-          P4 lets engineers describe how a network device should process packets; P4THLS turns
-          those descriptions into efficient FPGA hardware. A Python tool extracts the headers,
-          parsers, tables and actions of a P4 program and generates pipelined HLS C++ from reusable
-          templates, covering the whole data plane: parsing, match-action processing, metadata
-          handling and deparsing.
+          P4 lets engineers describe how a network device should process packets; P4THLS turns those descriptions into efficient FPGA hardware. A Python tool extracts the headers, parsers, tables and actions of a P4 program and generates pipelined HLS C++ from reusable templates, covering the whole data plane: parsing, match-action processing, metadata handling and deparsing.
         </p>
         <p>
-          The flow from code generation through C/RTL co-simulation to bitstream is fully
-          automated. Host software drives an AMD Alveo U280 card over PCIe, where designs were
-          benchmarked for throughput, latency and resource use with DPDK and TRex traffic.
+          The flow from code generation through C/RTL co-simulation to bitstream is fully automated. Host software drives an AMD Alveo U280 card over PCIe, where designs were benchmarked for throughput, latency and resource use with DPDK and TRex traffic.
+        </p>
+        <p>
+          A stateful extension generates HLS C++ for P4 registers and state-dependent operations, so the generated FPGA data planes can also support in-network telemetry and flow control.
         </p>
       </div>
-      <a class="more" href="https://doi.org/10.1109/ACCESS.2025.3610893" target="_blank" rel="noopener">IEEE Access, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="related">
+        <h4 class="related-title">Related publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.1109/ACCESS.2025.3610893" target="_blank" rel="noopener">P4THLS: A Templated HLS Framework to Automate Efficient Mapping of P4 Data-Plane Applications to FPGAs<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="related-venue">IEEE Access, 2025</span></li>
+          <li><a href="https://doi.org/10.3390/fi17110530" target="_blank" rel="noopener">A Stateful Extension to P4THLS for Advanced Telemetry and Flow Control<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="related-venue">Future Internet, 2025</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- ---------- 02.5 ---------- -->
-  <section class="section project" id="p-stateful-p4thls" data-nav="projects" aria-labelledby="t-stateful-p4thls">
-    <header class="section-head project-head">
-      <span class="num">02.5</span>
-      <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2025</span></p>
-    </header>
-    <div class="section-body reveal">
-      <h3 class="project-title" id="t-stateful-p4thls">Stateful P4THLS</h3>
-      <p class="project-sub">Telemetry and flow control on FPGA data planes</p>
-      <div class="prose">
-        <p>
-          Extends P4THLS to stateful packet processing, generating HLS C++ for P4 registers and
-          state-dependent operations so FPGA data planes can support in-network telemetry and
-          flow control.
-        </p>
-      </div>
-      <a class="more" href="https://doi.org/10.3390/fi17110530" target="_blank" rel="noopener">Future Internet, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </section>
-
-  <!-- ---------- 02.6 ---------- -->
   <section class="section project" id="p-hlscam" data-nav="projects" aria-labelledby="t-hlscam">
     <header class="section-head project-head">
-      <span class="num">02.6</span>
+      <span class="num">02.5</span>
       <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2025</span></p>
     </header>
     <div class="section-body reveal">
@@ -346,19 +325,22 @@
       <p class="project-sub">Content-addressable memories in HLS</p>
       <div class="prose">
         <p>
-          Parameterized, fine-tuned HLS C++ architectures for content-addressable memories, the
-          fast lookup structures behind match-action tables. Architectural alternatives are
-          explored along with their performance and resource trade-offs on FPGAs.
+          Parameterized, fine-tuned HLS C++ architectures for content-addressable memories, the fast lookup structures behind match-action tables. Architectural alternatives are explored along with their performance and resource trade-offs on FPGAs.
         </p>
       </div>
-      <a class="more" href="https://doi.org/10.3390/electronics14091765" target="_blank" rel="noopener">Electronics, 2025<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="related">
+        <h4 class="related-title">Related publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.3390/electronics14091765" target="_blank" rel="noopener">HLSCAM: Fine-Tuned HLS-based Content Addressable Memory Implementation for Packet Processing on FPGA<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="related-venue">Electronics, 2025</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- ---------- 02.7 ---------- -->
+  <!-- ---------- 02.6 ---------- -->
   <section class="section project" id="p-agf" data-nav="projects" aria-labelledby="t-agf">
     <header class="section-head project-head">
-      <span class="num">02.7</span>
+      <span class="num">02.6</span>
       <p class="project-meta"><span>Ph.D. research · Polytechnique Montréal</span><span class="when">2024</span></p>
     </header>
     <div class="section-body reveal">
@@ -366,18 +348,22 @@
       <p class="project-sub">From P4 to RTL, with a resilient operating mode</p>
       <div class="prose">
         <p>
-          An FPGA-based Access Gateway Function built from P4-generated RTL that operates in both
-          a normal and a resilient mode.
+          An FPGA-based Access Gateway Function built from P4-generated RTL that operates in both a normal and a resilient mode.
         </p>
       </div>
-      <a class="more" href="https://doi.org/10.1109/DRCN60692.2024.10539150" target="_blank" rel="noopener">DRCN, 2024<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="related">
+        <h4 class="related-title">Related publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.1109/DRCN60692.2024.10539150" target="_blank" rel="noopener">Normal and Resilient Mode FPGA-based Access Gateway Function Through P4-generated RTL<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="related-venue">DRCN, 2024</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- ---------- 02.8 ---------- -->
+  <!-- ---------- 02.7 ---------- -->
   <section class="section project" id="p-cache-sim" data-nav="projects" aria-labelledby="t-cache-sim">
     <header class="section-head project-head">
-      <span class="num">02.8</span>
+      <span class="num">02.7</span>
       <p class="project-meta"><span>Polytechnique Montréal</span><span class="when">2023</span></p>
     </header>
     <div class="section-body reveal">
@@ -385,81 +371,50 @@
       <p class="project-sub">A desktop tool that also runs as a service</p>
       <div class="prose">
         <p>
-          A modular C++ cache simulator with a Qt graphical interface, first built as a standalone
-          desktop application and later extended with a REST API so it can run as a server-side
-          component.
+          A modular C++ cache simulator with a Qt graphical interface, first built as a standalone desktop application and later extended with a REST API so it can run as a server-side component.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ---------- 02.9 ---------- -->
-  <section class="section project" id="p-approx-mult" data-nav="projects" aria-labelledby="t-approx-mult">
-    <header class="section-head project-head">
-      <span class="num">02.9</span>
-      <p class="project-meta"><span>Research · computer arithmetic</span><span class="when">2021 – 2022</span></p>
-    </header>
-    <div class="section-body reveal">
-      <h3 class="project-title" id="t-approx-mult">Configurable approximate multipliers</h3>
-      <p class="project-sub">Trading a little accuracy for a lot less power</p>
-      <div class="prose">
-        <p>
-          Approximate multiplier designs that trade a controlled amount of accuracy for lower
-          power, with a high level of configurability so the accuracy can be tuned to a power
-          budget.
-        </p>
-      </div>
-      <span class="more-group">
-        <a class="more" href="https://doi.org/10.1016/j.micpro.2022.104519" target="_blank" rel="noopener">Microprocessors and Microsystems, 2022<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="more" href="https://doi.org/10.1016/j.future.2020.09.008" target="_blank" rel="noopener">FGCS, 2021<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </span>
-    </div>
-  </section>
-
-  <!-- ---------- 02.10 ---------- -->
+  <!-- ---------- 02.8 ---------- -->
   <section class="section project" id="p-av-mixer" data-nav="projects" aria-labelledby="t-av-mixer">
     <header class="section-head project-head">
-      <span class="num">02.10</span>
-      <p class="project-meta"><span>SAMIM Company · Tehran</span><span class="when">2019 – 2021</span></p>
+      <span class="num">02.8</span>
+      <p class="project-meta"><span>SAMIM Company</span><span class="when">2019 – 2021</span></p>
     </header>
     <div class="section-body reveal">
       <h3 class="project-title" id="t-av-mixer">2 M/E audio/video mixer switch</h3>
       <p class="project-sub">A real-time embedded video mixer</p>
       <div class="prose">
         <p>
-          The mixer's embedded software architecture was designed around multithreaded processes,
-          inter-process communication and a custom Yocto-based Linux deployment on NXP i.MX6
-          boards. Audio/video capture, processing and streaming pipelines were built with
-          GStreamer and FFmpeg, and the physical panel's GUI was developed to integrate touch
-          displays, crossbar keys, joysticks and rotary controls.
+          The mixer's embedded software architecture was designed around multithreaded processes, inter-process communication and a custom Yocto-based Linux deployment on NXP i.MX6 boards. Audio/video capture, processing and streaming pipelines were built with GStreamer and FFmpeg, and the physical panel's GUI was developed to integrate touch displays, crossbar keys, joysticks and rotary controls.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ---------- 02.11 ---------- -->
+  <!-- ---------- 02.9 ---------- -->
   <section class="section project" id="p-soft-panel" data-nav="projects" aria-labelledby="t-soft-panel">
     <header class="section-head project-head">
-      <span class="num">02.11</span>
-      <p class="project-meta"><span>SAMIM Company · Tehran</span><span class="when">2018 – 2019</span></p>
+      <span class="num">02.9</span>
+      <p class="project-meta"><span>SAMIM Company</span><span class="when">2018 – 2019</span></p>
     </header>
     <div class="section-body reveal">
       <h3 class="project-title" id="t-soft-panel">Soft Panel for the video mixer switch</h3>
       <p class="project-sub">A software alternative to a physical control panel</p>
       <div class="prose">
         <p>
-          A Qt/C++ desktop application that replaces the video mixer's physical control panel with
-          a cost-effective software alternative, communicating with the mixer's processing server
-          over ZeroMQ.
+          A Qt/C++ desktop application that replaces the video mixer's physical control panel with a cost-effective software alternative, communicating with the mixer's processing server over ZeroMQ.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ---------- 02.12 ---------- -->
+  <!-- ---------- 02.10 ---------- -->
   <section class="section project" id="p-hw-trojan" data-nav="projects" aria-labelledby="t-hw-trojan">
     <header class="section-head project-head">
-      <span class="num">02.12</span>
+      <span class="num">02.10</span>
       <p class="project-meta"><span>M.Sc. thesis · University of Tehran</span><span class="when">2018</span></p>
     </header>
     <div class="section-body reveal">
@@ -467,9 +422,7 @@
       <p class="project-sub">Hardware security in nanoscale chips</p>
       <div class="prose">
         <p>
-          Research, based on circuit-level simulation, on reducing the effect of manufacturing
-          process variation in nanoscale chips, which can mask the traces of a hardware Trojan, so
-          that malicious circuit modifications are detected more reliably.
+          Research, based on circuit-level simulation, on reducing the effect of manufacturing process variation in nanoscale chips, which can mask the traces of a hardware Trojan, so that malicious circuit modifications are detected more reliably.
         </p>
       </div>
     </div>
